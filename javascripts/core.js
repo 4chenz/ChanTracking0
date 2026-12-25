@@ -1717,7 +1717,7 @@ function contentLoaded() {
   
   cloneTopNav();
   
-  initAnalytics();
+  //initAnalytics();
   
   params = location.pathname.split(/\//);
   
