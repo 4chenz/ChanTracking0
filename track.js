@@ -234,6 +234,7 @@ var load = function() {
     loadFile('https://www.4chan.org/robots.txt', 'pages/robots.txt');
     loadFile('https://www.4chan.org/sitemap.xml', 'pages/sitemap.xml');
     loadFile('https://www.4chan.org/banned', 'pages/banned.html');
+    loadFile('https://4chan.org/privacy.html', 'pages/privacy.html');
 
     loadFile('https://s.4cdn.org/js/core.' + now + '.js', 'javascripts/core.js');
     loadFile('https://s.4cdn.org/js/extension.' + now + '.js', 'javascripts/extension.js');
